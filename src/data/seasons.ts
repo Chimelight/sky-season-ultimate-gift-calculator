@@ -47,6 +47,21 @@ export interface Season {
 
 export const SEASONS: Season[] = [
   {
+    id: 'season-of-gathering',
+    label: '2027 Season of Gathering (Beta)',
+    seasonName: 'Season of Gathering',
+    startDate: '2027-01-15',
+    rules: { cpd:6, pass:30, heart:3, l1f:4, l2f:6, l3f:8, l4f:10 },
+    spirits: [
+      { name: 'Perfect Scolding Student',   levels: [[], [22, 10], [36, 12], [32]] },
+      { name: 'Fragrant Daydream Forester', levels: [[], [22, 10], [36, 12], [32]] },
+      { name: 'Humming Scaredy Cadet',      levels: [[], [10, 10], [26, 12], [14]] },
+      { name: 'Fiery Chuckling Scout',      levels: [[], [22, 10], [36, 12], [14]] },
+    ],
+    ultimates: [{ hearts: 2 }, { hearts: 2 }],
+    targetIdx: 0,
+  },
+  {
     id: 'season-of-pearl',
     label: '2026 Season of Pearl',
     seasonName: 'Season of Pearl',
