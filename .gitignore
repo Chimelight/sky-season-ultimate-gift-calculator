@@ -7,5 +7,10 @@
 !.claude/commands/
 *.env
 
+# Local mirrors generated for other AI coding agents (CLAUDE.md and
+# .claude/commands/ are the tracked source of truth).
+.agents/
+AGENTS.md
+
 node_modules/
 dist/
